@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arjun Verma — Full-Stack Developer</title>
+<meta name="description" content="Portfolio of a full-stack developer specializing in Python, Django, React and data-driven applications.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Background canvas (schematic grid + particles) ===== -->
+<canvas id="bg-canvas"></canvas>
+<div class="grain"></div>
+
+<!-- ===== Progress bar ===== -->
+<div class="scroll-progress"><div id="scrollBar"></div></div>
+
+<!-- ===== Nav ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-bracket">&lt;</span>MD NAFISH<span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home"><span class="idx">~/</span>home</a>
+      <a href="#about" class="nav-link" data-section="about"><span class="idx">~/</span>about</a>
+      <a href="#stack" class="nav-link" data-section="stack"><span class="idx">~/</span>stack</a>
+      <a href="#skills" class="nav-link" data-section="skills"><span class="idx">~/</span>skills</a>
+      <a href="#projects" class="nav-link" data-section="projects"><span class="idx">~/</span>projects</a>
+      <a href="#contact" class="nav-link" data-section="contact"><span class="idx">~/</span>contact</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+
+    <div class="hero-copy" data-reveal>
+      <div class="eyebrow"><span class="dot"></span> AVAILABLE FOR OPPORTUNITIES</div>
+      <h1 class="hero-title">
+        Building software<br>
+        that <span class="highlight">compiles</span><br>
+        &amp; <span class="highlight">scales</span>.
+      </h1>
+      <p class="hero-sub">I'm Md Nafish — a full-stack developer who turns problems into working, production-ready systems.</p>
+
+      <div class="terminal" id="terminal">
+        <div class="terminal-bar">
+          <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+          <span class="terminal-title">zsh — whoami</span>
+        </div>
+        <div class="terminal-body">
+          <p><span class="prompt">nafis@dev</span><span class="path">:~$</span> <span id="typed"></span><span class="cursor">▌</span></p>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="bi bi-arrow-down-right"></i></a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-visual" id="heroVisual" data-reveal>
+      <div class="stack-scene" id="stackScene">
+        <div class="stack-card" data-depth="0" style="--c:#ffb454;">
+          <i class="bi bi-filetype-py"></i><span>Python</span>
+        </div>
+        <div class="stack-card" data-depth="1" style="--c:#64d9c7;">
+          <i class="bi bi-braces-asterisk"></i><span>Django</span>
+        </div>
+        <div class="stack-card" data-depth="2" style="--c:#ff6b9d;">
+          <i class="bi bi-filetype-jsx"></i><span>React.js</span>
+        </div>
+        <div class="stack-card" data-depth="3" style="--c:#7aa2f7;">
+          <i class="bi bi-database-fill"></i><span>MongoDB</span>
+        </div>
+        <div class="stack-card" data-depth="4" style="--c:#ffb454;">
+          <i class="bi bi-git"></i><span>Git</span>
+        </div>
+        <div class="stack-ring"></div>
+        <div class="stack-ring ring2"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span>scroll</span>
+    <i class="bi bi-chevron-down"></i>
+  </a>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="section" id="about">
+  <div class="section-head" data-reveal>
+    <span class="file-tab">~/about.md</span>
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text" data-reveal>
+      <p class="lead">I am a passionate and dedicated software developer with a strong interest in full-stack web development and problem-solving.</p>
+      <p>I enjoy building scalable, user-friendly applications and continuously learning new technologies to improve my technical expertise. Whether it's architecting a backend, wiring up a database, or polishing a UI, I like understanding how every layer of a system fits together.</p>
+      <p>I'm a quick learner, a team player, and committed to delivering high-quality software solutions — the kind that hold up outside the demo.</p>
+
+      <div class="about-tags">
+        <span>Quick Learner</span>
+        <span>Team Player</span>
+        <span>Problem Solver</span>
+        <span>Detail Oriented</span>
+      </div>
+    </div>
+
+    <div class="about-stats" data-reveal>
+      <div class="stat-card">
+        <i class="bi bi-code-slash"></i>
+        <h3>Full-Stack</h3>
+        <p>Comfortable across frontend, backend, and database layers.</p>
+      </div>
+      <div class="stat-card">
+        <i class="bi bi-diagram-3"></i>
+        <h3>System Thinking</h3>
+        <p>Designs APIs and data models before writing a single route.</p>
+      </div>
+      <div class="stat-card">
+        <i class="bi bi-graph-up-arrow"></i>
+        <h3>Always Learning</h3>
+        <p>Currently exploring data science &amp; predictive modeling.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TOOLS & TECHNOLOGIES ===== -->
+<section class="section section-alt" id="stack">
+  <div class="section-head" data-reveal>
+    <span class="file-tab">~/stack.json</span>
+    <h2>Tools &amp; Technologies</h2>
+  </div>
+
+  <div class="stack-grid" data-reveal>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-code-square"></i> Languages</h3>
+      <ul>
+        <li><i class="bi bi-filetype-py"></i> Python</li>
+        <li><i class="bi bi-cup-hot-fill"></i> Java</li>
+        <li><i class="bi bi-filetype-js"></i> JavaScript</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-layout-text-window-reverse"></i> Frontend</h3>
+      <ul>
+        <li><i class="bi bi-filetype-html"></i> HTML5</li>
+        <li><i class="bi bi-filetype-css"></i> CSS3</li>
+        <li><i class="bi bi-filetype-jsx"></i> React.js</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-server"></i> Backend</h3>
+      <ul>
+        <li><i class="bi bi-braces-asterisk"></i> Django</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-database"></i> Database</h3>
+      <ul>
+        <li><i class="bi bi-database-fill"></i> MongoDB</li>
+        <li><i class="bi bi-database-fill-gear"></i> MySQL</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-git"></i> Version Control</h3>
+      <ul>
+        <li><i class="bi bi-git"></i> Git</li>
+        <li><i class="bi bi-github"></i> GitHub</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-hdd-network"></i> API Development</h3>
+      <ul>
+        <li><i class="bi bi-arrow-left-right"></i> REST APIs</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-tools"></i> Dev Tools</h3>
+      <ul>
+        <li><i class="bi bi-code"></i> VS Code</li>
+        <li><i class="bi bi-send-fill"></i> Postman</li>
+      </ul>
+    </div>
+
+    <div class="stack-col">
+      <h3><i class="bi bi-cloud-arrow-up"></i> Deployment</h3>
+      <ul>
+        <li><i class="bi bi-triangle-fill"></i> Vercel</li>
+        <li><i class="bi bi-lightning-charge-fill"></i> Netlify</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===== SKILLS / COMPETENCIES ===== -->
+<section class="section" id="skills">
+  <div class="section-head" data-reveal>
+    <span class="file-tab">~/skills.log</span>
+    <h2>Full-Stack Web Development</h2>
+  </div>
+
+  <div class="skills-grid" data-reveal>
+    <div class="skill-chip"><i class="bi bi-phone"></i> Responsive Web Design</div>
+    <div class="skill-chip"><i class="bi bi-plug"></i> REST API Development</div>
+    <div class="skill-chip"><i class="bi bi-diagram-2"></i> Database Design &amp; Management</div>
+    <div class="skill-chip"><i class="bi bi-shield-lock"></i> Authentication &amp; Authorization</div>
+    <div class="skill-chip"><i class="bi bi-git"></i> Git &amp; GitHub Collaboration</div>
+    <div class="skill-chip"><i class="bi bi-lightbulb"></i> Problem Solving</div>
+    <div class="skill-chip"><i class="bi bi-bug"></i> Debugging &amp; Testing</div>
+    <div class="skill-chip"><i class="bi bi-box"></i> Object-Oriented Programming</div>
+    <div class="skill-chip"><i class="bi bi-people"></i> Teamwork &amp; Communication</div>
+    <div class="skill-chip"><i class="bi bi-arrow-repeat"></i> Continuous Learning</div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="section section-alt" id="projects">
+  <div class="section-head" data-reveal>
+    <span class="file-tab">~/projects</span>
+    <h2>Projects</h2>
+  </div>
+
+  <div class="projects-grid">
+
+    <article class="project-card tilt" data-reveal>
+      <div class="project-glow"></div>
+      <div class="project-top">
+        <span class="project-index">01</span>
+        <i class="bi bi-egg-fried"></i>
+      </div>
+      <h3>Food Delivery Website</h3>
+      <p>A full-stack food ordering platform built with Django — covering menus, cart logic, order flow and an admin dashboard for restaurant owners.</p>
+      <div class="project-tags">
+        <span>Django</span><span>Python</span><span>MySQL</span><span>REST API</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+        <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+      </div>
+    </article>
+
+    <article class="project-card tilt" data-reveal>
+      <div class="project-glow"></div>
+      <div class="project-top">
+        <span class="project-index">02</span>
+        <i class="bi bi-graph-up"></i>
+      </div>
+      <h3>Score Prediction — Data Science</h3>
+      <p>A regression-based model that predicts student exam scores from study patterns, with data cleaning, visualization and evaluation pipelines.</p>
+      <div class="project-tags">
+        <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Data Viz</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+        <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+      </div>
+    </article>
+
+    <article class="project-card tilt" data-reveal>
+      <div class="project-glow"></div>
+      <div class="project-top">
+        <span class="project-index">03</span>
+        <i class="bi bi-window-stack"></i>
+      </div>
+      <h3>Personal Portfolio</h3>
+      <p>This site — a responsive, animated portfolio built from scratch with HTML, CSS and JavaScript, featuring 3D tilt interactions and scroll reveals.</p>
+      <div class="project-tags">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+        <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live Demo</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="section" id="contact">
+  <div class="section-head" data-reveal>
+    <span class="file-tab">~/contact.sh</span>
+    <h2>Get In Touch</h2>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info" data-reveal>
+      <p class="lead">Have a project in mind, or just want to talk shop? My inbox is open.</p>
+
+      <a href="mailto:mdnafish0720@gmail.com" class="contact-line">
+        <i class="bi bi-envelope-fill"></i>
+        <span>mdnafish0720@gmail.com</span>
+      </a>
+      <a href="tel:+911234567890" class="contact-line">
+        <i class="bi bi-telephone-fill"></i>
+        <span>+91 9142990720</span>
+      </a>
+      <div class="contact-line">
+        <i class="bi bi-geo-alt-fill"></i>
+        <span>India · Open to remote work</span>
+      </div>
+
+      <div class="hero-socials contact-socials">
+        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+        <a href="#" aria-label="LeetCode"><i class="bi bi-braces"></i></a>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" data-reveal novalidate>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+        <span class="error-msg" data-for="name"></span>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        <span class="error-msg" data-for="email"></span>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        <span class="error-msg" data-for="message"></span>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">
+        <span id="submitLabel">Send Message</span> <i class="bi bi-send-fill"></i>
+      </button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <a href="#home" class="logo">
+      <span class="logo-bracket">&lt;</span>MD NAFISH<span class="logo-bracket">/&gt;</span>
+    </a>
+    <p class="footer-tag">Designed &amp; built by MD NAFISH — every pixel version-controlled.</p>
+
+    <div class="footer-links">
+      <a href="#about">About</a>
+      <a href="#stack">Stack</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="hero-socials">
+      <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="#" aria-label="Twitter / X"><i class="bi bi-twitter-x"></i></a>
+      <a href="#" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> Md nafish. All rights reserved.</span>
+    <button id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
